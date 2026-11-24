@@ -18,6 +18,7 @@ Explore, organize, and enjoy your favorite digital books anytime, anywhere.
 
 **Developed with ❤️ for a Better Digital Reading Experience**
 
-© 2026 SSILibrary. All Rights Reserved.
+© 2026 SS
+Library. All Rights Reserved.
 
 </div>
