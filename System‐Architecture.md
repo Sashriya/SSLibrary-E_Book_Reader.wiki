@@ -1,8 +1,8 @@
-# 🏗️ SSILibrary – System Architecture
+# 🏗️ SSLibrary – System Architecture
 
 ## 1. Introduction
 
-The SSILibrary E-Book Reader follows a modular application structure designed to provide users with an organized and convenient digital reading experience.
+The SSLibrary E-Book Reader follows a modular application structure designed to provide users with an organized and convenient digital reading experience.
 
 The system can be understood through the following conceptual components.
 
@@ -69,7 +69,7 @@ The system can be understood through the following conceptual components.
 
 ## 4. System Workflow
 
-1. The user opens the SSILibrary application.
+1. The user opens the SSLibrary application.
 2. The application displays the available interface.
 3. The user explores the digital library.
 4. The user selects a book.
@@ -94,4 +94,6 @@ The system can be understood through the following conceptual components.
 
 ## Conclusion
 
-The conceptual architecture of SSILibrary provides an organized structure for digital book access and reading.
+The conceptual architecture of SSLibrary provides an organized structure for digital book access and reading.
+
+<img width="1086" height="1148" alt="system" src="https://github.com/user-attachments/assets/add05c06-bc0a-4972-825f-8f9b8f1346a7" />
