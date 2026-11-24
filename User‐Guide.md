@@ -8,7 +8,7 @@ This guide explains how users can navigate the application and access digital re
 
 ## 2. Getting Started
 
-1. Open the SSILibrary application.
+1. Open the SSLibrary application.
 2. Navigate to the home page.
 3. Explore the available application options.
 4. Browse the digital book collection.
@@ -45,9 +45,9 @@ Users can navigate through the application using the available interface options
 
 ## 7. Frequently Asked Questions (FAQ)
 
-**Q1. What is SSILibrary?**
+**Q1. What is SSLibrary?**
 
-SSILibrary is a digital E-Book Reader platform designed to make reading convenient and accessible.
+SSLibrary is a digital E-Book Reader platform designed to make reading convenient and accessible.
 
 **Q2. What is the main purpose of this application?**
 
@@ -71,6 +71,8 @@ For project-related questions, suggestions, or technical issues, use the reposit
 
 ## Conclusion
 
-SSILibrary makes digital reading easier through an organized library and a convenient reading interface.
+SSLibrary makes digital reading easier through an organized library and a convenient reading interface.
 
 **Happy Reading! 📚**
+
+<img width="1086" height="1148" alt="user" src="https://github.com/user-attachments/assets/0f338b58-d01d-4104-a469-5b7254023d95" />
