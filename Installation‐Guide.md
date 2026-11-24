@@ -10,7 +10,7 @@ Port already in use | Use another available port
 
 <h2><span>Conclusion</span></h2><p><span>Follow these steps to set up and run the SSILibrary E-Book Reader project in your local development environment.</span></p><p><strong><span>Note:</span></strong><span> Commands are examples. Use the actual runtime, dependency manager, and scripts configured in the repository.</span></p><!--EndFragment-->
 
-<img width="268" height="356" alt="install" src="https://github.com/user-attachments/assets/5142ba4f-b362-4441-adc4-de21b54823c8" />
+<img width="1086" height="1148" alt="install" src="https://github.com/user-attachments/assets/5142ba4f-b362-4441-adc4-de21b54823c8" />
 
 </body>
 </html>
