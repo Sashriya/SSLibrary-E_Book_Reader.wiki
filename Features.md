@@ -2,7 +2,7 @@
 
 ## Overview
 
-SSILibrary – E-Book Reader provides a simple and user-friendly platform for accessing and reading digital books.
+SSLibrary – E-Book Reader provides a simple and user-friendly platform for accessing and reading digital books.
 
 ## Core Features
 
@@ -40,4 +40,7 @@ SSILibrary – E-Book Reader provides a simple and user-friendly platform for ac
 
 ---
 
-**SSILibrary – Your Digital Library, Anytime and Anywhere!**
+**SSLibrary – Your Digital Library, Anytime and Anywhere!**
+
+<img width="269" height="359" alt="features" src="https://github.com/user-attachments/assets/fa286106-5f33-4019-b78b-cd4b628a03f6" />
+
