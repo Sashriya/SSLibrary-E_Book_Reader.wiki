@@ -42,5 +42,5 @@ SSLibrary – E-Book Reader provides a simple and user-friendly platform for acc
 
 **SSLibrary – Your Digital Library, Anytime and Anywhere!**
 
-<img width="269" height="359" alt="features" src="https://github.com/user-attachments/assets/fa286106-5f33-4019-b78b-cd4b628a03f6" />
+<img width="1089" height="1148" alt="features" src="https://github.com/user-attachments/assets/fa286106-5f33-4019-b78b-cd4b628a03f6" />
 
