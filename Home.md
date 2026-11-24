@@ -50,4 +50,4 @@ Refer to the repository's license file for information about usage, modification
 
 **SSILibrary – Making Digital Reading Simple and Accessible!** 📚
 
-<img width="1086" height="1248" alt="library img" src="https://github.com/user-attachments/assets/0c20f5db-eb54-482f-958f-998f0306693d" />
+<img width="1086" height="1148" alt="library img" src="https://github.com/user-attachments/assets/0c20f5db-eb54-482f-958f-998f0306693d" />
